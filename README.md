@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**11** solved · 7 problems · 0 labs · 2 math · 2 intuition
+**13** solved · 9 problems · 0 labs · 2 math · 2 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -17,7 +17,9 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Implement ReLU and Leaky ReLU](https://www.deep-ml.com/problems/1226) | easy | 2026-12-16 | [solution](problems/1226-implement-relu-and-leaky-relu) |
 | [Leaky ReLU Activation Function](https://www.deep-ml.com/problems/44) | easy | 2026-12-15 | [solution](problems/0044-leaky-relu-activation-function) |
 | [Linear Kernel Function](https://www.deep-ml.com/problems/45) | easy | 2025-05-28 | [solution](problems/0045-linear-kernel-function) |
+| [Matrix-Vector Dot Product](https://www.deep-ml.com/problems/1) | easy | 2025-06-18 | [solution](problems/0001-matrix-vector-dot-product) |
 | [Reshape and Transpose a Tensor](https://www.deep-ml.com/problems/1221) | easy | 2026-12-15 | [solution](problems/1221-reshape-and-transpose-a-tensor) |
+| [Transpose of a Matrix](https://www.deep-ml.com/problems/2) | easy | 2025-06-18 | [solution](problems/0002-transpose-of-a-matrix) |
 | [GPT FeedForward Block (Linear-GELU-Linear)](https://www.deep-ml.com/problems/1007) | medium | 2026-12-21 | [solution](problems/1007-gpt-feedforward-block-linear-gelu-linear) |
 
 ## Math
