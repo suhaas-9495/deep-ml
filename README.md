@@ -2,11 +2,17 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**2** solved · 0 problems · 0 labs · 0 math · 2 intuition
+**3** solved · 0 problems · 0 labs · 1 math · 2 intuition
 
 ![Coverage](./coverage.svg)
 
 [**Browse the interactive portfolio**](https://suhaas-9495.github.io/deep-ml/) to replay this filling in over time.
+
+## Math
+
+| | Difficulty | Solved | |
+| --- | --- | --- | --- |
+| [Derivatives and Gradients](https://www.deep-ml.com/math-problems/1) | easy | 2026-12-14 | [solution](math/0001-derivatives-and-gradients) |
 
 ## Intuition
 
