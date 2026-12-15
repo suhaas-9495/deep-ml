@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**5** solved · 1 problems · 0 labs · 2 math · 2 intuition
+**6** solved · 2 problems · 0 labs · 2 math · 2 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -12,6 +12,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 
 | | Difficulty | Solved | |
 | --- | --- | --- | --- |
+| [Create and Inspect a Tensor](https://www.deep-ml.com/problems/1220) | easy | 2026-12-15 | [solution](problems/1220-create-and-inspect-a-tensor) |
 | [Leaky ReLU Activation Function](https://www.deep-ml.com/problems/44) | easy | 2026-12-15 | [solution](problems/0044-leaky-relu-activation-function) |
 
 ## Math
