@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T18:18:13.007Z",
+  "generated_at": "2026-12-21T19:24:19.680Z",
   "items": {
     "intuition:yes-or-no": {
       "kind": "intuition",
@@ -123,9 +123,9 @@
       "url": "https://www.deep-ml.com/problems/1007",
       "path": "problems/1007-gpt-feedforward-block-linear-gelu-linear",
       "first_solved_at": "2026-12-21T18:18:12.226Z",
-      "last_pushed_at": "2026-12-21T18:18:12.226Z",
+      "last_pushed_at": "2026-12-21T19:24:18.732Z",
       "language": "python",
-      "lines": 12
+      "lines": 11
     }
   }
 }
