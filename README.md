@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**25** solved · 19 problems · 0 labs · 2 math · 4 intuition
+**26** solved · 20 problems · 0 labs · 2 math · 4 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -31,6 +31,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [GPT FeedForward Block (Linear-GELU-Linear)](https://www.deep-ml.com/problems/1007) | medium | 2026-12-21 | [solution](problems/1007-gpt-feedforward-block-linear-gelu-linear) |
 | [Implement Layer Normalization for Sequence Data](https://www.deep-ml.com/problems/109) | medium | 2026-12-25 | [solution](problems/0109-implement-layer-normalization-for-sequence-data) |
 | [Matrix Transformation ](https://www.deep-ml.com/problems/7) | medium | 2025-07-04 | [solution](problems/0007-matrix-transformation) |
+| [Implement Multi-Head Attention](https://www.deep-ml.com/problems/94) | hard | 2026-12-29 | [solution](problems/0094-implement-multi-head-attention) |
 
 ## Math
 
