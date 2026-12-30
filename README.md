@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**27** solved · 20 problems · 0 labs · 2 math · 5 intuition
+**28** solved · 20 problems · 0 labs · 2 math · 6 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -47,6 +47,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [At least one right](https://www.deep-ml.com/intuition/at-least-one-right) | easy | 2026-12-28 | [solution](intuition/at-least-one-right-at-least-one-right) |
 | [Fair share](https://www.deep-ml.com/intuition/fair-share) | easy | 2026-12-30 | [solution](intuition/fair-share-fair-share) |
 | [Merge the most common pair](https://www.deep-ml.com/intuition/merge-common-pair) | easy | 2026-12-26 | [solution](intuition/merge-common-pair-merge-the-most-common-pair) |
+| [The billionaire](https://www.deep-ml.com/intuition/the-billionaire) | easy | 2026-12-30 | [solution](intuition/the-billionaire-the-billionaire) |
 | [Who’s to blame](https://www.deep-ml.com/intuition/whos-to-blame) | easy | 2026-12-14 | [solution](intuition/whos-to-blame-who-s-to-blame) |
 | [Yes or no chances](https://www.deep-ml.com/intuition/yes-or-no) | easy | 2026-12-10 | [solution](intuition/yes-or-no-yes-or-no-chances) |
 
